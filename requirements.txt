@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pandas
+google-analytics-data
+openai
